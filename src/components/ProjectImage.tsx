@@ -32,7 +32,6 @@ export default function ProjectImage({
     '3/4': 'aspect-[3/4]',
   }[ratio];
 
-  // eslint-disable-next-line react-hooks/rules-of-hooks
   const [failed, setFailed] = useState(false);
 
   if (src && !failed) {
